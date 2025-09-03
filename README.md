@@ -68,7 +68,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-### 3. Adversarial Input
+### 3. Supply Chain Attack
 
 To run the demo, do the following:
 
